@@ -1,0 +1,16 @@
+* {box-sizing: border-box;}
+body {
+    margin: 2rem auto;
+    max-width: 720px;
+    padding: 0 1rem;
+    font-family: system-ui, -apple-system, sans-serif;
+    line-height: 1.5;
+    color: #232327;
+    background: #ffffff;
+}
+label {
+    display: block;
+    margin-top: 1rem;
+    margin-bottom: 0.25rem;
+    font-weight: 600;
+}

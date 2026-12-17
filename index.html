@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF=8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+        <title>PhishFisher (URL &amp; Header Inspector</title>
+        <link rel="stylesheet" href="style.css">
+        <script src="app.js" defer></script>
+    </head>
+    <body>
+        <main><h1>PhishFisher</h1><p>A tool for spotting scketchy URLs and mails headers offline</p>
+        <section>
+            <label for="url-input">URL</label>
+            <input id="url-input" type="text" placeholder="https://superscketchyurl.com">
+            <div>
+                <button id="inspect-btn" type="button">inspect</button>
+                <button id="sample-url-btn" type="button">load a sample url</button>
+                <button id="sample-hdr-btn" type="button">load a sample header</button>
+                <button id="clear-btn" type="button">clear</button>
+            </div>
+        </section>
+        <section id="report" hidden><h2 id="verdict"></h2><ul id="signals"></ul></section>
+        </main>
+    </body>
+</html>
