@@ -14,3 +14,23 @@ label {
     margin-bottom: 0.25rem;
     font-weight: 600;
 }
+input[type="text"],
+textarea{
+    width: 100%;
+    padding: 0.5rem;
+    border: 1px solid #52525b ;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 0.9rem;
+}
+div {margin-top: 0.75rem;}
+button {
+    padding: 0.4rem 0.75rem;
+    margin-right: 0.4rem;
+    border: 1px solid #18181b;
+    background: #f4f4f5;
+    cursor: pointer;
+}
+button:hover{background: #e4e4e7;}
+#report {margin-top: 1.5rem;padding-top: 1rem;border-top: 1px solid #d4d4d8;}
+#signals {padding-left: 1.25rem; font-family: ui-monospace, SFMono-Regular, Menlo, monospace;font-size: 0.87rem;}
+#signals li{margin-bottom: 0.4rem;}
